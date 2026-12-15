@@ -4,11 +4,8 @@ Building modern, scalable, and user-friendly mobile applications with Flutter & 
 
 💫 About Me
 📱 Passionate about Mobile App Development
-
 🔥 Currently focusing on Flutter & Firebase
-
 🌱 Learning Advanced Flutter Architecture
-
 🎯 Goal: Build production-ready applications and publish them on the Play Store.
 
 📍 Tiruchirappalli, India.
