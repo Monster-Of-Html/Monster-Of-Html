@@ -1,16 +1,34 @@
-## Hi there 👋
+Hi 👋, I'm Vigneshwaran
+🚀 Flutter Developer
+Passionate about building modern, scalable, and user-friendly mobile applications with Flutter and Dart. I enjoy turning ideas into real-world solutions and continuously improving my mobile development skills.
 
-<!--
-**Monster-Of-Html/Monster-Of-Html** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Tech Stack
+Flutter
+Dart
+Firebase
+REST APIs
+Git & GitHub
+HTML
+CSS
+JavaScript
+🌱 Currently Learning
+Advanced Flutter Development
+State Management (Provider, Riverpod, BLoC)
+Clean Architecture
+Firebase Integration
+Mobile UI/UX Design
+📱 Featured Projects
+🔹 Expense Tracker App
+🔹 Weather App
+🔹 Notes App with Firebase
+🔹 Portfolio App
+🔹 E-Commerce Flutter App
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎯 Goals
+Build production-ready Flutter applications
+Contribute to open-source projects
+Master Flutter & Firebase
+Publish apps on Google Play Store
+Grow as a professional Mobile App Developer
+📍 Location
+India 🇮🇳
