@@ -11,7 +11,7 @@ Building modern, scalable, and user-friendly mobile applications with Flutter & 
 
 🎯 Goal: Build production-ready applications and publish them on the Play Store
 
-📍 Chennai, India 🇮🇳
+📍 Tiruchirappalli, India
 
 🛠️ Tech Stack
 💙 Flutter
